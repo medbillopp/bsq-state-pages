@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python make_alabama.py)",
+      "Bash(python patch_alabama.py)",
+      "Bash(del make_alabama.py patch_alabama.py)",
+      "Bash(Remove-Item \"C:\\\\Users\\\\rjsna\\\\Downloads\\\\bsq-state-pages\\\\make_alabama.py\", \"C:\\\\Users\\\\rjsna\\\\Downloads\\\\bsq-state-pages\\\\patch_alabama.py\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(r'C:\\\\Users\\\\rjsna\\\\Downloads\\\\bsq-state-pages\\\\template.json', encoding='utf-8'\\)\\); print\\(type\\(d\\)\\); print\\(len\\(json.dumps\\(d\\)\\)\\)\")",
+      "Bash(python -c \"import os; print\\(os.path.getsize\\(r'C:\\\\Users\\\\rjsna\\\\Downloads\\\\bsq-state-pages\\\\template.json'\\)\\)\")",
+      "Bash(python -c \"import json; t = json.load\\(open\\(r'C:\\\\Users\\\\rjsna\\\\Downloads\\\\bsq-state-pages\\\\template.json', encoding='utf-8'\\)\\); print\\('Keys:', list\\(t.keys\\(\\)\\)\\); print\\('Size in chars:', len\\(json.dumps\\(t\\)\\)\\)\")",
+      "Bash(python -c \"import json; t=json.load\\(open\\('template.json',encoding='utf-8'\\)\\); print\\('valid JSON, top keys:', list\\(t.keys\\(\\)\\) if isinstance\\(t,dict\\) else 'list len='+str\\(len\\(t\\)\\)\\)\")",
+      "Bash(python)",
+      "Bash(PYTHONIOENCODING=utf-8 python)",
+      "Bash(PYTHONIOENCODING=utf-8 python /tmp/gen_arizona.py)",
+      "Bash(cygpath -w /tmp/gen_arizona.py)",
+      "PowerShell($paths = @\\(\"C:\\\\Users\\\\rjsna\\\\AppData\\\\Local\\\\Temp\\\\gen_arizona.py\", \"C:\\\\tmp\\\\gen_arizona.py\", \"/tmp/gen_arizona.py\"\\); foreach \\($p in $paths\\) { if \\(Test-Path -LiteralPath $p\\) { Write-Output \"FOUND: $p\" } }; Get-ChildItem -Path \"C:\\\\Users\\\\rjsna\\\\AppData\\\\Local\\\\Temp\\\\gen_arizona.py\" -ErrorAction SilentlyContinue | Format-List)"
+    ]
+  }
+}

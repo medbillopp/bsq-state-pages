@@ -1,0 +1,1 @@
+Using template.json as the base and florida.md as the copy mapping reference, replace all Florida-specific content with the Alabama copy from copy/alabama.md and save the output as output/alabama.json.
